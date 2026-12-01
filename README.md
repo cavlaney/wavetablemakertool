@@ -2,14 +2,13 @@
 
 A Windows desktop wavetable maker that turns images into 2048-sample single-cycle wavetables, exported as 32-bit float mono WAV files with Serum and Vital clm metadata.
 
-![Wavetable Maker Tool screenshot](Screenshots/1.png)
-
 **Available only for Windows**
+
+![Wavetable Maker Tool screenshot](Screenshots/1.png)
 
 Compiled with Tauri v2, React, Vite, Tailwind CSS and the Web Audio API.
 
-
-## How It Works
+## Screenshots
 
 ![Wavetable Maker Tool screenshot](Screenshots/2.png)
 - Select your image
