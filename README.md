@@ -16,32 +16,90 @@ Built with Tauri v2, React, Vite, Tailwind CSS and the Web Audio API.
 - **Visual feedback:** waterfall view of all frames and an oscilloscope for the active frame.
 - **Export:** 32-bit float mono WAV, 2048 samples per frame, with a `clm ` chunk (`<!>2048 10000000 wavetable`) so Serum and Vital recognise it as a wavetable.
 
-## Download
-
-Windows installer: [Releases](https://github.com/cavlaney/wavetablemakertool/releases/latest)
-
-The installer is unsigned, so Windows SmartScreen or some antivirus engines may warn about it. The full source is in this repo if you'd rather build it yourself.
-
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) v18 or later
 - [Rust and Cargo](https://rustup.rs/)
 - Platform dependencies for Tauri v2. On Windows this means the Microsoft Visual Studio C++ Build Tools and WebView2. For macOS and Linux, see the [Tauri prerequisites guide](https://v2.tauri.app/start/prerequisites/).
 
+## Download
+
+Windows installer: [latest release](https://github.com/cavlaney/wavetablemakertool/releases/latest)
+
+The installer is unsigned, so Windows SmartScreen or some antivirus engines may show a warning. The full source is in this repository if you would rather build it yourself.
+
 ## Getting started
 
+### 1. Check your tools
+
+After installing the prerequisites above, confirm each one works. Open a terminal (Command Prompt, PowerShell or Terminal) and run:
+
 ```bash
-# 1. Install dependencies
+git --version
+node --version
+npm --version
+rustc --version
+cargo --version
+```
+
+Install what's missing.
+
+### 2. Create a folder and get the source
+
+Create a folder for your projects, move into it, and clone the repository with Git:
+
+```bash
+mkdir projects
+cd projects
+git clone https://github.com/cavlaney/wavetablemakertool.git
+cd wavetablemakertool
+```
+
+This creates a `wavetablemakertool` folder containing the source. To get later updates, run `git pull` from inside that folder.
+
+Don't want to use Git? On the repository page, choose **Code > Download ZIP**, extract it, and open a terminal inside the extracted folder.
+
+### 3. Install dependencies
+
+From inside the project folder:
+
+```bash
 npm install
+```
 
-# 2. Start the desktop app in development mode
+This installs the front-end packages. The Rust packages are downloaded automatically the first time you run or build the app with Tauri.
+
+### 4. Run in development mode
+
+```bash
 npm run tauri dev
+```
 
-# 3. Build a production executable and installer
+Tauri starts the Vite dev server on port 1420 and opens the desktop window. The first run compiles the Rust side and can take several minutes. Later runs are much faster. Edits to files in `src/` reload automatically.
+
+Port 1420 must be free. If it is in use, close whatever is using it and run the command again.
+
+Running `npm run dev` on its own only starts the web page in a browser. Use `npm run tauri dev` for the real desktop app.
+
+### 5. Build the installer
+
+```bash
 npm run tauri build
 ```
 
-Build output is written to `src-tauri/target/release/bundle/`.
+This builds the front end, compiles the Rust app in release mode and packages the installer. Output is written to `src-tauri/target/release/bundle/`. On Windows you will find:
+
+- `nsis/` containing a `...-setup.exe` installer
+- `msi/` containing an `.msi` installer
+
+The standalone executable is in `src-tauri/target/release/`.
+
+### Troubleshooting
+
+- **`cargo` or `rustc` not found:** install Rust from https://rustup.rs, then open a new terminal.
+- **Linker or `link.exe` errors on Windows:** install the Visual Studio C++ Build Tools and select the "Desktop development with C++" workload.
+- **Blank window or WebView errors on Windows:** install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+- **Dependency errors after pulling updates:** run `npm install` again.
 
 ## Usage
 
