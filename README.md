@@ -39,7 +39,7 @@ Compiled with Tauri v2, React, Vite, Tailwind CSS and the Web Audio API.
 
 ## Download
 
-Windows installer: [latest release](https://github.com/cavlaney/wavetablemakertool/releases/latest)
+Windows installer: [latest release](https://cavlaney.gumroad.com/l/wavetablemakertool)
 
 The installer is unsigned, so Windows SmartScreen or some antivirus engines may show a warning. The full source is in this repository if you would rather build it yourself.
 
