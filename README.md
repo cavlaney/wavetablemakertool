@@ -34,13 +34,13 @@ Compiled with Tauri v2, React, Vite, Tailwind CSS and the Web Audio API.
 
 - [Node.js](https://nodejs.org/) v18 or later
 - [Rust and Cargo](https://rustup.rs/)
-- Platform dependencies for Tauri v2. On Windows this means the Microsoft Visual Studio C++ Build Tools and WebView2. For macOS and Linux, see the [Tauri prerequisites guide](https://v2.tauri.app/start/prerequisites/).
+- Platform dependencies for Tauri v2. On Windows this means the Microsoft Visual Studio C++ Build Tools and WebView2. See the [Tauri prerequisites guide](https://v2.tauri.app/start/prerequisites/).
 
-## Download
+## Download Windows Installer
 
 Windows installer: [latest release](https://cavlaney.gumroad.com/l/wavetablemakertool)
 
-The installer is unsigned, so Windows SmartScreen or some antivirus engines may show a warning. The full source is in this repository if you would rather build it yourself.
+The installer is unsigned. Windows SmartScreen or some antivirus engines may show a warning. The full source is in this repository.
 
 ## Getting started
 
