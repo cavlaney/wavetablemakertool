@@ -16,6 +16,12 @@ Built with Tauri v2, React, Vite, Tailwind CSS and the Web Audio API.
 - **Visual feedback:** waterfall view of all frames and an oscilloscope for the active frame.
 - **Export:** 32-bit float mono WAV, 2048 samples per frame, with a `clm ` chunk (`<!>2048 10000000 wavetable`) so Serum and Vital recognise it as a wavetable.
 
+## Download
+
+Windows installer: [Releases](https://github.com/cavlaney/wavetablemakertool/releases/latest)
+
+The installer is unsigned, so Windows SmartScreen or some antivirus engines may warn about it. The full source is in this repo if you'd rather build it yourself.
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) v18 or later
