@@ -1,10 +1,13 @@
-# Wavetable Maker Tool v1.0
+# Wavetable Maker Tool
 
-A desktop wavetable maker that turns images into 2048-sample single-cycle wavetables, exported as 32-bit float mono WAV files with Serum and Vital `clm ` metadata.
+A Windows desktop wavetable maker that turns images into 2048-sample single-cycle wavetables, exported as 32-bit float mono WAV files with Serum and Vital clm metadata.
 
 ![Wavetable Maker Tool screenshot](Screenshots/1.png)
 
-Built with Tauri v2, React, Vite, Tailwind CSS and the Web Audio API.
+**Available only for Windows**
+
+Compiled with Tauri v2, React, Vite, Tailwind CSS and the Web Audio API.
+
 
 ## How It Works
 
@@ -139,3 +142,5 @@ Released under the [MIT License](LICENSE).
 ## Author
 
 Created by Cavlaney. Website: [cavlaney.wordpress.com](https://cavlaney.wordpress.com)
+
+Tips are welcome and go towards building more Australian music - [cavlaney.gumroad.com/l/wavetablemakertool](https://cavlaney.gumroad.com/l/wavetablemakertool)
